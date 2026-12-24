@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agent-schedule-guard"
+version = "1.0.0"
+description = "Stop AI coding agents from stalling on phantom timers, unbacked waits, and invalid schedule calls."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.9"
+authors = [{ name = "Konoyo" }]
+keywords = ["antigravity", "claude-code", "codex", "ai-agents", "hooks", "schedule", "watchdog"]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+]
+
+[project.urls]
+Homepage = "https://github.com/Konoyo-014/agent-schedule-guard"
+Repository = "https://github.com/Konoyo-014/agent-schedule-guard"
+Issues = "https://github.com/Konoyo-014/agent-schedule-guard/issues"
+
+[project.scripts]
+agent-schedule-guard = "agent_schedule_guard.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["agent_schedule_guard*"]

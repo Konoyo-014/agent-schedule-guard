@@ -1,0 +1,25 @@
+{
+  "asg-schedule-pretool-guard": {
+    "PreToolUse": [
+      {
+        "matcher": "schedule",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 hooks/schedule_pretool_guard.py --harness antigravity --lang auto",
+            "timeout": 5
+          }
+        ]
+      }
+    ]
+  },
+  "asg-stop-guard": {
+    "Stop": [
+      {
+        "type": "command",
+        "command": "python3 hooks/stop_guard.py --harness antigravity --lang auto",
+        "timeout": 15
+      }
+    ]
+  }
+}

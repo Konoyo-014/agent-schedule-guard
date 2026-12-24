@@ -1,0 +1,21 @@
+{
+  "name": "agent-schedule-guard",
+  "displayName": "Agent Schedule Guard",
+  "version": "1.0.0",
+  "description": "Prevents AI coding agents from stalling on phantom timers, unbacked waits, and invalid schedule calls across long-running sessions.",
+  "author": {
+    "name": "Konoyo",
+    "url": "https://github.com/Konoyo-014"
+  },
+  "homepage": "https://github.com/Konoyo-014/agent-schedule-guard",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Konoyo-014/agent-schedule-guard"
+  },
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Audit my latest Antigravity transcript.jsonl for phantom timers and idle stalls",
+    "Set up a safe recurring polling loop with schedule for a long-running background job",
+    "Test whether a draft assistant message triggers agent-schedule-guard detectors"
+  ]
+}
